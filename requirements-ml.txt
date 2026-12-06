@@ -98,7 +98,7 @@ farama-notifications==0.0.6
     # via gymnasium
 fastenum==1.1.2
     # via flatland-rl (pyproject.toml)
-filelock==4.2.4
+filelock==4.3.0
     # via
     #   python-discovery
     #   ray
