@@ -383,8 +383,10 @@ class RailEnvPersister(object):
         if dones is not None:
             env.dones = dones
 
-        # TODO bad code smell - agent_position initialized in reset() only.
-        env.agent_positions = np.zeros((env.height, env.width), dtype=int) - 1
+        env.agent_positions = np.full((env.height, env.width), -1, dtype=int)
+        for agent in env.agents:
+            if agent.current_entry_point is not None:
+                env.agent_positions[agent.current_entry_point[0]] = agent.handle
 
         # backwards compatibility
         for agent in env.agents:
