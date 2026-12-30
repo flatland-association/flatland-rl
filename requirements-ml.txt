@@ -359,7 +359,7 @@ pure-eval==0.2.4
     # via stack-data
 py-spy==0.4.2
     # via ray
-pyarrow==26.0.0
+pyarrow==26.0.1
     # via ray
 pyasn1==0.6.5
     # via pyasn1-modules
